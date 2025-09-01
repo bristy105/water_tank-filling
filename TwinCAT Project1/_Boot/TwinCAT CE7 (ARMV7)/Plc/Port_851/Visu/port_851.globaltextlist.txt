@@ -1,0 +1,9 @@
+Id;Default
+423; Max Capacity
+794;%d
+458;Pump status
+690;Reset Pump
+196;Start Pump
+935;Start_pump
+243;Stop Pump
+764;tank Max Capacity

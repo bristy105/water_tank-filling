@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4024.15">
+  <POU Name="FB_pump" Id="{7ff31198-f2a6-4019-a525-298971d1175d}" SpecialFunc="None">
+    <Declaration><![CDATA[FUNCTION_BLOCK FB_pump
+VAR_INPUT
+	rFlowRate : REAL := 50;
+	bStartCmd : BOOL; // (Input command to turn the pump on)
+	bStopCmd : BOOL ; //(Input command to turn the pump off)
+END_VAR
+VAR_OUTPUT
+	bIsOn : BOOL;
+END_VAR
+VAR
+END_VAR
+]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[]]></ST>
+    </Implementation>
+    <Method Name="Execute" Id="{3856512a-bb60-4200-8673-cb74037bd5c8}">
+      <Declaration><![CDATA[METHOD Execute : BOOL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+      <Implementation>
+        <ST><![CDATA[IF bStartCmd THEN
+	bIsOn:= TRUE;
+ELSE
+	bStopCmd := TRUE;
+	
+END_IF
+]]></ST>
+      </Implementation>
+    </Method>
+    <Method Name="SetFlowRate" Id="{db8a627a-028d-4ed6-95d6-bce12411b96c}">
+      <Declaration><![CDATA[METHOD PUBLIC SetFlowRate : BOOL
+VAR_INPUT
+	rRate : REAL;
+END_VAR
+]]></Declaration>
+      <Implementation>
+        <ST><![CDATA[(*Method to set the pump's flow rate.*)
+IF rRate >= 0 THEN
+	rFlowRate := rRate;
+	setFLowRate := TRUE;
+ELSE 
+	setFLowRate := FALSE;
+END_IF]]></ST>
+      </Implementation>
+    </Method>
+    <LineIds Name="FB_pump">
+      <LineId Id="9" Count="0" />
+    </LineIds>
+    <LineIds Name="FB_pump.Execute">
+      <LineId Id="5" Count="0" />
+      <LineId Id="9" Count="0" />
+      <LineId Id="11" Count="0" />
+      <LineId Id="13" Count="1" />
+      <LineId Id="10" Count="0" />
+      <LineId Id="12" Count="0" />
+    </LineIds>
+    <LineIds Name="FB_pump.SetFlowRate">
+      <LineId Id="5" Count="0" />
+      <LineId Id="7" Count="0" />
+      <LineId Id="12" Count="0" />
+      <LineId Id="14" Count="0" />
+      <LineId Id="16" Count="1" />
+      <LineId Id="15" Count="0" />
+    </LineIds>
+  </POU>
+</TcPlcObject>

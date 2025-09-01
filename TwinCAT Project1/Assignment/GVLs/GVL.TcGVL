@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4026.12">
+  <GVL Name="GVL" Id="{f2180339-86ed-45bc-a2aa-af6184ffd8d7}">
+    <Declaration><![CDATA[{attribute 'qualified_only'}
+VAR_GLOBAL
+	//HMI Interface Variables
+	HMI_TankLevel : REAL;
+	HMI_TankMaxCapacity :REAL;
+	HMI_PumpStatus : BOOL;
+	HMI_LevelHigh : BOOL := FALSE;
+    HMI_LevelLow : BOOL := FALSE;
+	
+	//HMI_control Variables
+	HMI_ResetTank : BOOL := FALSE;
+	HMI_PumpStart : BOOL;
+	HMI_PumpStop : BOOL;
+
+	 // System Status
+    rCycleTime : TIME := T#10MS;
+    rCycleTimeReal : REAL := 0.01; // 10ms in seconds
+	bAutoStopEnable     : BOOL := TRUE; // Enable automatic stop when tank full
+    
+END_VAR]]></Declaration>
+  </GVL>
+</TcPlcObject>

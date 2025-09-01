@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<TcLicenseInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.beckhoff.com/schemas/2011/11/TcLicenseInfo">
+	<LicenseInfo>
+		<SystemId>{A256EF43-CAE9-4BE9-1D91-FE9B75471B24}</SystemId>
+		<IssueTime>2025-08-31T19:33:00</IssueTime>
+		<ExpireTime>2025-09-08T00:00:00</ExpireTime>
+		<LicenseKey>1839c8acaf6d4ed51d8bc41f7ba6aa5ddc8145feb2a89726ede09b5207cc890427fde5ad27779e61a857255aeae340fa5660f60b63a85436d0255203e9fb38b93ecfd7f921c20711f9be972fafd10781797508d46384729e8e256bd062e2e8b4a63fdbeb0f0a641a32184ec291f63b72d26fe14425ba87eed5ba3db973f7293ac4d46f99cfe02db755f4436736f065a3590a1a0defe6acb8efdc8e73d89c8a21da51cc7c8f9decdfca818972e5d62a8425a09ce21826dad1ef345e266b5f3a23f6dd8fc26bf0bca5ee91c72154cdd9428e248624596da74714c24ced85dbeb22b1992ee942215b5457d5ca9b8e1d1d2ef4382c7304c3356237210e03c5334587</LicenseKey>
+		<License>
+			<LicenseId>{D4390DEA-A64D-494D-9E09-275326DBB0CB}</LicenseId>
+			<Name>TC3 PLC-HMI (RT)</Name>
+		</License>
+		<License>
+			<LicenseId>{FDE02854-39A7-440C-9EAE-C234A16A3CED}</LicenseId>
+			<Name>TC3 PLC-HMI</Name>
+			<OrderNo>TF1800</OrderNo>
+		</License>
+		<License>
+			<LicenseId>{4C256767-E6E6-4AF5-BD68-9F7ABAD0C200}</LicenseId>
+			<Name>TC3 ADS</Name>
+			<OrderNo>TC1000</OrderNo>
+		</License>
+		<License>
+			<LicenseId>{66689887-CCBD-452C-AC9A-039D997C6E66}</LicenseId>
+			<Name>TC3 PLC</Name>
+			<OrderNo>TC1200</OrderNo>
+		</License>
+		<License>
+			<LicenseId>{3FF18E97-7754-401B-93FB-70544DE28A13}</LicenseId>
+			<Name>TC3 IO</Name>
+			<OrderNo>TC1100</OrderNo>
+		</License>
+	</LicenseInfo>
+</TcLicenseInfo>

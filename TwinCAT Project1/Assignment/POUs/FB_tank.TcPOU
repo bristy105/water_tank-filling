@@ -1,0 +1,163 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4026.12">
+  <POU Name="FB_tank" Id="{67541906-1438-4159-a6f2-2cab570c27c8}" SpecialFunc="None">
+    <Declaration><![CDATA[FUNCTION_BLOCK FB_tank
+VAR_OUTPUT
+	bLevelHigh : BOOL; //True if rCurrentLevel reaches rMaxCapacity
+	bLevelLow : BOOL; // TRUE IF rCurrentLevel is below a small threshold, 1 Liter
+END_VAR
+VAR
+	rMaxCapacity : REAL := 1000.0; // [L]
+	rCurrentLevel : REAL := 0.0; // [L],(Represents the current water level in Liters
+	rLevelLowThresh  : REAL := 1.0;       // [L]
+END_VAR
+]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[]]></ST>
+    </Implementation>
+    <Method Name="CheckLimitsAndFlags" Id="{073d79cc-0e76-4d9b-a3cb-96950da8ec9a}">
+      <Declaration><![CDATA[METHOD PRIVATE CheckLimitsAndFlags : BOOL
+
+VAR
+	rCapacity: REAL;
+END_VAR]]></Declaration>
+      <Implementation>
+        <ST><![CDATA[IF (rCurrentLevel >= rMaxCapacity) THEN
+	rCurrentLevel := rMaxCapacity;
+END_IF
+
+IF rCurrentLevel >= rMaxCapacity THEN
+	bLevelHigh := TRUE;
+END_IF
+
+IF (rCurrentLevel <= rLevelLowThresh) THEN
+	bLevelLow := TRUE;
+END_IF]]></ST>
+      </Implementation>
+    </Method>
+    <Property Name="CurrentLevel" Id="{e2efb812-4543-40a5-b285-c5e05038abcc}">
+      <Declaration><![CDATA[PROPERTY PUBLIC CurrentLevel : REAL
+]]></Declaration>
+      <Get Name="Get" Id="{3775e6c6-c910-4180-ba8a-7b4d756d3fff}">
+        <Declaration><![CDATA[VAR
+END_VAR
+]]></Declaration>
+        <Implementation>
+          <ST><![CDATA[rCurrentLevel := CurrentLevel;]]></ST>
+        </Implementation>
+      </Get>
+      <Set Name="Set" Id="{6e8bb868-e5cd-471b-8b6e-abbc8fb52964}">
+        <Declaration><![CDATA[VAR
+END_VAR
+]]></Declaration>
+        <Implementation>
+          <ST><![CDATA[CurrentLevel := rCurrentLevel;]]></ST>
+        </Implementation>
+      </Set>
+    </Property>
+    <Property Name="MaxCapacity" Id="{d28b55c0-a4cb-462f-aee8-8e94f79c1427}">
+      <Declaration><![CDATA[PROPERTY PUBLIC MaxCapacity : REAL]]></Declaration>
+      <Get Name="Get" Id="{880b2aa4-d139-44f7-9519-7b3f46092d9f}">
+        <Declaration><![CDATA[VAR
+END_VAR
+]]></Declaration>
+        <Implementation>
+          <ST><![CDATA[rMaxCapacity := MaxCapacity;]]></ST>
+        </Implementation>
+      </Get>
+      <Set Name="Set" Id="{b879c580-5e36-47d1-ad31-805f02cf0d8a}">
+        <Declaration><![CDATA[VAR
+END_VAR
+]]></Declaration>
+        <Implementation>
+          <ST><![CDATA[MaxCapacity := rMaxCapacity;]]></ST>
+        </Implementation>
+      </Set>
+    </Property>
+    <Method Name="Reset" Id="{9e93bdb6-2ea6-4c22-878c-a951eb68ed73}">
+      <Declaration><![CDATA[METHOD PUBLIC Reset : BOOL]]></Declaration>
+      <Implementation>
+        <ST><![CDATA[rCurrentLevel := 0.0;
+Reset := TRUE;
+CheckLimitsAndFlags();]]></ST>
+      </Implementation>
+    </Method>
+    <Method Name="SetCapacity" Id="{dea466e5-82b9-40c9-b0fd-04fadca0ee4c}">
+      <Declaration><![CDATA[METHOD PUBLIC SetCapacity : BOOL
+VAR_INPUT
+	rCapacity : REAL;
+END_VAR
+
+]]></Declaration>
+      <Implementation>
+        <ST><![CDATA[//Method to set the maximum capacity
+IF rCapacity >= rMaxCapacity THEN
+	rCapacity := rMaxCapacity;
+	SetCapacity := TRUE;
+ELSE
+    SetCapacity := FALSE;
+END_IF
+CheckLimitsAndFlags();]]></ST>
+      </Implementation>
+    </Method>
+    <Method Name="UpdateLevel" Id="{53f5371b-515b-439a-8e34-114bb30d988b}">
+      <Declaration><![CDATA[METHOD PUBLIC UpdateLevel : BOOL
+VAR_INPUT
+	rFlowRate : REAL;
+	rTimeStepSec : REAL; 
+END_VAR
+]]></Declaration>
+      <Implementation>
+        <ST><![CDATA[(*Method to calculate the
+new rCurrentLevel based on incoming flow rate and the time elapsed during the
+PLC cycle.*)
+rCurrentLevel := rCurrentLevel + rFlowRate * rTimeStepSec ; 
+CheckLimitsAndFlags();]]></ST>
+      </Implementation>
+    </Method>
+    <LineIds Name="FB_tank">
+      <LineId Id="20" Count="0" />
+    </LineIds>
+    <LineIds Name="FB_tank.CheckLimitsAndFlags">
+      <LineId Id="5" Count="0" />
+      <LineId Id="11" Count="0" />
+      <LineId Id="24" Count="0" />
+      <LineId Id="28" Count="0" />
+      <LineId Id="19" Count="0" />
+      <LineId Id="29" Count="1" />
+      <LineId Id="22" Count="0" />
+      <LineId Id="20" Count="0" />
+      <LineId Id="25" Count="0" />
+      <LineId Id="27" Count="0" />
+    </LineIds>
+    <LineIds Name="FB_tank.CurrentLevel.Get">
+      <LineId Id="2" Count="0" />
+    </LineIds>
+    <LineIds Name="FB_tank.CurrentLevel.Set">
+      <LineId Id="2" Count="0" />
+    </LineIds>
+    <LineIds Name="FB_tank.MaxCapacity.Get">
+      <LineId Id="2" Count="0" />
+    </LineIds>
+    <LineIds Name="FB_tank.MaxCapacity.Set">
+      <LineId Id="2" Count="0" />
+    </LineIds>
+    <LineIds Name="FB_tank.Reset">
+      <LineId Id="5" Count="0" />
+      <LineId Id="9" Count="0" />
+      <LineId Id="6" Count="0" />
+    </LineIds>
+    <LineIds Name="FB_tank.SetCapacity">
+      <LineId Id="5" Count="0" />
+      <LineId Id="11" Count="1" />
+      <LineId Id="19" Count="2" />
+      <LineId Id="13" Count="0" />
+      <LineId Id="9" Count="0" />
+    </LineIds>
+    <LineIds Name="FB_tank.UpdateLevel">
+      <LineId Id="8" Count="1" />
+      <LineId Id="5" Count="0" />
+      <LineId Id="10" Count="1" />
+    </LineIds>
+  </POU>
+</TcPlcObject>

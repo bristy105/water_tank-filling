@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4026.12">
+  <POU Name="MAIN" Id="{331fb97d-882d-43c1-ab0e-4f1abe639953}" SpecialFunc="None">
+    <Declaration><![CDATA[PROGRAM MAIN
+VAR
+	tank : FB_tank;
+	pump : FB_pump;
+	
+	//Control Logic Variables
+	bFirstCycle : BOOL := TRUE; // Flag for initialization
+	bAutoStopEnable : BOOL := FALSE; // Automatic stop when tank full
+	
+    // Internal variables
+    bResetTankTrig      : R_TRIG;           // Rising edge trigger for reset
+	
+END_VAR]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[IF bFirstCycle THEN
+	tank.SetCapacity(1000.0);
+	pump.SetFlowRate(50.0);
+	bFirstCycle := FALSE;
+END_IF
+
+//Initialize HMI Variables
+ GVL.HMI_TankMaxCapacity := Tank.MaxCapacity;
+
+ 
+
+
+//Handle Reset command from HMI
+  bResetTankTrig(CLK :=GVL.HMI_ResetTank); 
+  IF bResetTankTrig.Q THEN
+	  tank.Reset();
+	  GVL.HMI_ResetTank := FALSE;// Reset the HMI command
+  END_IF
+  
+pump.Execute();
+
+
+// Update tank level if pump is running and tank is not full
+IF pump.bIsOn AND NOT tank.bLevelHigh THEN
+	tank.UpdateLevel(50,0.01);
+END_IF
+
+// Automatic pump stop when tank is full
+IF tank.bLevelHigh THEN
+	bAutoStopEnable := TRUE;
+	GVL.HMI_PumpStop := TRUE;
+ELSE
+	bAutoStopEnable := FALSE;
+END_IF
+// Reset HMI commands (edge-triggered behavior)
+IF GVL.HMI_PumpStart THEN
+    GVL.HMI_PumpStart := FALSE;
+END_IF
+IF GVL.HMI_PumpStop AND NOT bAutoStopEnable THEN
+    GVL.HMI_PumpStop := FALSE;
+END_IF
+
+//Update HMI Variable
+GVL.HMI_TankLevel := tank.CurrentLevel;
+GVL.HMI_TankMaxCapacity := tank.MaxCapacity;
+GVL.HMI_PumpStatus := pump.bIsOn;
+GVL.HMI_LevelHigh := tank.bLevelHigh;
+GVL.HMI_LevelLow := tank.bLevelLow;]]></ST>
+    </Implementation>
+    <LineIds Name="MAIN">
+      <LineId Id="22" Count="1" />
+      <LineId Id="25" Count="0" />
+      <LineId Id="27" Count="0" />
+      <LineId Id="26" Count="0" />
+      <LineId Id="29" Count="0" />
+      <LineId Id="28" Count="0" />
+      <LineId Id="74" Count="0" />
+      <LineId Id="76" Count="1" />
+      <LineId Id="44" Count="1" />
+      <LineId Id="43" Count="0" />
+      <LineId Id="46" Count="0" />
+      <LineId Id="49" Count="1" />
+      <LineId Id="52" Count="0" />
+      <LineId Id="51" Count="0" />
+      <LineId Id="48" Count="0" />
+      <LineId Id="2" Count="0" />
+      <LineId Id="54" Count="1" />
+      <LineId Id="53" Count="0" />
+      <LineId Id="8" Count="1" />
+      <LineId Id="35" Count="0" />
+      <LineId Id="37" Count="0" />
+      <LineId Id="36" Count="0" />
+      <LineId Id="56" Count="1" />
+      <LineId Id="61" Count="0" />
+      <LineId Id="59" Count="1" />
+      <LineId Id="58" Count="0" />
+      <LineId Id="78" Count="5" />
+      <LineId Id="66" Count="0" />
+      <LineId Id="68" Count="0" />
+      <LineId Id="67" Count="0" />
+      <LineId Id="69" Count="4" />
+    </LineIds>
+  </POU>
+</TcPlcObject>
