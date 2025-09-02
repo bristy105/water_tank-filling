@@ -43,7 +43,7 @@ END_IF]]></ST>
 END_VAR
 ]]></Declaration>
         <Implementation>
-          <ST><![CDATA[rCurrentLevel := CurrentLevel;]]></ST>
+          <ST><![CDATA[CurrentLevel := THIS^.rCurrentLevel;]]></ST>
         </Implementation>
       </Get>
       <Set Name="Set" Id="{6e8bb868-e5cd-471b-8b6e-abbc8fb52964}">
@@ -51,7 +51,7 @@ END_VAR
 END_VAR
 ]]></Declaration>
         <Implementation>
-          <ST><![CDATA[CurrentLevel := rCurrentLevel;]]></ST>
+          <ST><![CDATA[]]></ST>
         </Implementation>
       </Set>
     </Property>
@@ -62,7 +62,7 @@ END_VAR
 END_VAR
 ]]></Declaration>
         <Implementation>
-          <ST><![CDATA[rMaxCapacity := MaxCapacity;]]></ST>
+          <ST><![CDATA[MaxCapacity := THIS^.rMaxCapacity;]]></ST>
         </Implementation>
       </Get>
       <Set Name="Set" Id="{b879c580-5e36-47d1-ad31-805f02cf0d8a}">
@@ -70,7 +70,7 @@ END_VAR
 END_VAR
 ]]></Declaration>
         <Implementation>
-          <ST><![CDATA[MaxCapacity := rMaxCapacity;]]></ST>
+          <ST><![CDATA[]]></ST>
         </Implementation>
       </Set>
     </Property>

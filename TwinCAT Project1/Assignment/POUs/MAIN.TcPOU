@@ -4,15 +4,22 @@
     <Declaration><![CDATA[PROGRAM MAIN
 VAR
 	tank : FB_tank;
-	pump : FB_pump;
+	pump: FB_pump;
 	
 	//Control Logic Variables
 	bFirstCycle : BOOL := TRUE; // Flag for initialization
 	bAutoStopEnable : BOOL := FALSE; // Automatic stop when tank full
 	
+	// System parameters
+    rCycleTime : REAL := 0.01;         // PLC cycle time in seconds (10ms)
+    
     // Internal variables
     bResetTankTrig      : R_TRIG;           // Rising edge trigger for reset
 	
+	 // Control variables for HMI interface
+    bStartPumpCmd : BOOL := FALSE;     // Start pump command from HMI
+    bStopPumpCmd : BOOL := FALSE;      // Stop pump command from HMI
+    bResetTankCmd : BOOL := FALSE;     // Reset tank command from HMI0
 END_VAR]]></Declaration>
     <Implementation>
       <ST><![CDATA[IF bFirstCycle THEN
@@ -20,12 +27,6 @@ END_VAR]]></Declaration>
 	pump.SetFlowRate(50.0);
 	bFirstCycle := FALSE;
 END_IF
-
-//Initialize HMI Variables
- GVL.HMI_TankMaxCapacity := Tank.MaxCapacity;
-
- 
-
 
 //Handle Reset command from HMI
   bResetTankTrig(CLK :=GVL.HMI_ResetTank); 
@@ -36,10 +37,15 @@ END_IF
   
 pump.Execute();
 
+// Update pump inputs based on HMI commands and automatic control
+pump.bStartCmd := bStartPumpCmd AND NOT bAutoStopEnable;
+pump.bStopCmd := bStopPumpCmd OR bAutoStopEnable;
+
 
 // Update tank level if pump is running and tank is not full
 IF pump.bIsOn AND NOT tank.bLevelHigh THEN
-	tank.UpdateLevel(50,0.01);
+	tank.UpdateLevel(rFlowRate := pump.FlowRate,
+        rTimeStepSec := rCycleTime);
 END_IF
 
 // Automatic pump stop when tank is full
@@ -49,13 +55,19 @@ IF tank.bLevelHigh THEN
 ELSE
 	bAutoStopEnable := FALSE;
 END_IF
-// Reset HMI commands (edge-triggered behavior)
-IF GVL.HMI_PumpStart THEN
-    GVL.HMI_PumpStart := FALSE;
+
+//=============================================================================
+// RESET FUNCTIONALITY
+//=============================================================================
+// Edge detection for reset command from HMI
+bResetTankTrig (CLK := bResetTankCmd);
+
+// Execute reset when rising edge detected
+IF bResetTankTrig .Q THEN
+    tank.Reset();
+    bAutoStopEnable := FALSE;   // Clear auto-stop condition
 END_IF
-IF GVL.HMI_PumpStop AND NOT bAutoStopEnable THEN
-    GVL.HMI_PumpStop := FALSE;
-END_IF
+
 
 //Update HMI Variable
 GVL.HMI_TankLevel := tank.CurrentLevel;
@@ -69,11 +81,7 @@ GVL.HMI_LevelLow := tank.bLevelLow;]]></ST>
       <LineId Id="25" Count="0" />
       <LineId Id="27" Count="0" />
       <LineId Id="26" Count="0" />
-      <LineId Id="29" Count="0" />
-      <LineId Id="28" Count="0" />
-      <LineId Id="74" Count="0" />
-      <LineId Id="76" Count="1" />
-      <LineId Id="44" Count="1" />
+      <LineId Id="45" Count="0" />
       <LineId Id="43" Count="0" />
       <LineId Id="46" Count="0" />
       <LineId Id="49" Count="1" />
@@ -81,9 +89,14 @@ GVL.HMI_LevelLow := tank.bLevelLow;]]></ST>
       <LineId Id="51" Count="0" />
       <LineId Id="48" Count="0" />
       <LineId Id="2" Count="0" />
-      <LineId Id="54" Count="1" />
+      <LineId Id="54" Count="0" />
+      <LineId Id="84" Count="1" />
+      <LineId Id="55" Count="0" />
+      <LineId Id="87" Count="0" />
+      <LineId Id="86" Count="0" />
       <LineId Id="53" Count="0" />
       <LineId Id="8" Count="1" />
+      <LineId Id="88" Count="0" />
       <LineId Id="35" Count="0" />
       <LineId Id="37" Count="0" />
       <LineId Id="36" Count="0" />
@@ -91,7 +104,8 @@ GVL.HMI_LevelLow := tank.bLevelLow;]]></ST>
       <LineId Id="61" Count="0" />
       <LineId Id="59" Count="1" />
       <LineId Id="58" Count="0" />
-      <LineId Id="78" Count="5" />
+      <LineId Id="90" Count="10" />
+      <LineId Id="89" Count="0" />
       <LineId Id="66" Count="0" />
       <LineId Id="68" Count="0" />
       <LineId Id="67" Count="0" />

@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4024.15">
+<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4026.12">
   <Visu Name="Visualization" Id="{5d31f866-00db-427a-9f6e-abf76c84b88d}">
     <XmlArchive>
       <Data>
@@ -87,6 +87,7 @@
                           <v n="ExplicitColor">-16777216</v>
                           <v n="CanonicalName">"Font-Standard"</v>
                           <v n="FontName">"Arial"</v>
+                          <v n="DisplayName">""</v>
                           <v n="FontSize">12</v>
                           <v n="ScriptIdentification">0</v>
                           <v n="DoubleFontSize" t="Double">0</v>
@@ -136,6 +137,10 @@
                 <d n="SubElements" t="Hashtable" />
                 <v n="VisualElementId">0</v>
                 <l n="UserManagementAccessRights" t="ArrayList" />
+                <v n="AnimationDuration">"0"</v>
+                <v n="BringToForeground">""</v>
+                <v n="ElementVersion" t="Byte">0</v>
+                <n n="TabOrder" />
               </o>
               <o>
                 <a n="ConfiguredComplexInputs" et="ComplexInput" />
@@ -215,6 +220,14 @@
                       <v n="Id">2880254039L</v>
                       <v n="Value">""</v>
                     </o>
+                    <o>
+                      <v n="Id">550940142L</v>
+                      <v n="Value">0</v>
+                    </o>
+                    <o>
+                      <v n="Id">1473355128L</v>
+                      <v n="Value">0</v>
+                    </o>
                   </l>
                 </o>
                 <v n="VisualElementName">"Lamp1"</v>
@@ -230,6 +243,10 @@
                 <d n="SubElements" t="Hashtable" />
                 <v n="VisualElementId">1</v>
                 <l n="UserManagementAccessRights" t="ArrayList" />
+                <v n="AnimationDuration">"0"</v>
+                <v n="BringToForeground">""</v>
+                <v n="ElementVersion" t="Byte">0</v>
+                <n n="TabOrder" />
               </o>
               <o>
                 <a n="ConfiguredComplexInputs" et="ComplexInput" />
@@ -333,6 +350,7 @@
                           <v n="ExplicitColor">-16777216</v>
                           <v n="CanonicalName">"Font-Standard"</v>
                           <v n="FontName">"Arial"</v>
+                          <v n="DisplayName">""</v>
                           <v n="FontSize">12</v>
                           <v n="ScriptIdentification">0</v>
                           <v n="DoubleFontSize" t="Double">0</v>
@@ -391,7 +409,7 @@
                 <v n="VisualElementIdentifier">"GenElemInst_4"</v>
                 <n n="VisualElementOfflinePaintCommands" />
                 <n n="VisualElementFrameInformation" />
-                <d n="VisualElementInputActions" t="Hashtable" ckt="String" cvt="IInputAction[]">
+                <d n="VisualElementInputActions" t="Hashtable" ckt="String" cvt="STSnippetInputAction[]">
                   <v>OnMouseDown</v>
                   <a cet="STSnippetInputAction">
                     <o>
@@ -406,6 +424,10 @@
                 <d n="SubElements" t="Hashtable" />
                 <v n="VisualElementId">3</v>
                 <l n="UserManagementAccessRights" t="ArrayList" />
+                <v n="AnimationDuration">"0"</v>
+                <v n="BringToForeground">""</v>
+                <v n="ElementVersion" t="Byte">0</v>
+                <n n="TabOrder" />
               </o>
               <o>
                 <a n="ConfiguredComplexInputs" et="ComplexInput" />
@@ -518,6 +540,7 @@
                           <v n="ExplicitColor">-16777216</v>
                           <v n="CanonicalName">"Font-Standard"</v>
                           <v n="FontName">"Arial"</v>
+                          <v n="DisplayName">""</v>
                           <v n="FontSize">12</v>
                           <v n="ScriptIdentification">0</v>
                           <v n="DoubleFontSize" t="Double">0</v>
@@ -567,6 +590,10 @@
                 <d n="SubElements" t="Hashtable" />
                 <v n="VisualElementId">8</v>
                 <l n="UserManagementAccessRights" t="ArrayList" />
+                <v n="AnimationDuration">"0"</v>
+                <v n="BringToForeground">""</v>
+                <v n="ElementVersion" t="Byte">0</v>
+                <n n="TabOrder" />
               </o>
               <o>
                 <a n="ConfiguredComplexInputs" et="ComplexInput" />
@@ -673,6 +700,7 @@
                           <v n="ExplicitColor">-16777216</v>
                           <v n="CanonicalName">"Font-Standard"</v>
                           <v n="FontName">"Arial"</v>
+                          <v n="DisplayName">""</v>
                           <v n="FontSize">12</v>
                           <v n="ScriptIdentification">0</v>
                           <v n="DoubleFontSize" t="Double">0</v>
@@ -734,6 +762,10 @@
                 <d n="SubElements" t="Hashtable" />
                 <v n="VisualElementId">9</v>
                 <l n="UserManagementAccessRights" t="ArrayList" />
+                <v n="AnimationDuration">"0"</v>
+                <v n="BringToForeground">""</v>
+                <v n="ElementVersion" t="Byte">0</v>
+                <n n="TabOrder" />
               </o>
               <o>
                 <a n="ConfiguredComplexInputs" et="ComplexInput" />
@@ -840,6 +872,7 @@
                           <v n="ExplicitColor">-16777216</v>
                           <v n="CanonicalName">"Font-Standard"</v>
                           <v n="FontName">"Arial"</v>
+                          <v n="DisplayName">""</v>
                           <v n="FontSize">12</v>
                           <v n="ScriptIdentification">0</v>
                           <v n="DoubleFontSize" t="Double">0</v>
@@ -901,6 +934,10 @@
                 <d n="SubElements" t="Hashtable" />
                 <v n="VisualElementId">10</v>
                 <l n="UserManagementAccessRights" t="ArrayList" />
+                <v n="AnimationDuration">"0"</v>
+                <v n="BringToForeground">""</v>
+                <v n="ElementVersion" t="Byte">0</v>
+                <n n="TabOrder" />
               </o>
               <o>
                 <a n="ConfiguredComplexInputs" et="ComplexInput" />
@@ -1080,6 +1117,12 @@
                             </a>
                             <v n="EnumValueLibraryId">"visuelemmeter, 3.5.13.0 (system)"</v>
                             <n n="DynamicEnumMemberVisibilityCheckerTypeGuid" />
+                            <a n="EnumValueDisplayName" et="String">
+                              <n />
+                              <n />
+                              <n />
+                              <n />
+                            </a>
                             <l n="TypeNodeChildren" t="ArrayList" />
                             <o n="TypeNodeType" t="TypeNodeType">
                               <v n="TypeClass" t="TypeClass">Userdef</v>
@@ -1104,6 +1147,7 @@
                             <v n="TypeNodeId" t="Int16">19</v>
                             <v n="TypeNodeIdLong">3087024125L</v>
                             <v n="LibraryId">"visuelemmeter, 3.5.13.0 (system)"</v>
+                            <n n="ElementId" />
                             <v n="DisplayTextId">"TL_ElementProperties.DiagramType"</v>
                             <v n="DescriptionTextID">"TL_ElementProperties.Desc_ScaleLocation"</v>
                             <v n="DescriptionUseParent">false</v>
@@ -1127,6 +1171,10 @@
                             </a>
                             <v n="EnumValueLibraryId">"visuelemmeter, 3.5.13.0 (system)"</v>
                             <n n="DynamicEnumMemberVisibilityCheckerTypeGuid" />
+                            <a n="EnumValueDisplayName" et="String">
+                              <n />
+                              <n />
+                            </a>
                             <l n="TypeNodeChildren" t="ArrayList" />
                             <o n="TypeNodeType" t="TypeNodeType">
                               <v n="TypeClass" t="TypeClass">Userdef</v>
@@ -1164,6 +1212,7 @@
                             <v n="TypeNodeId" t="Int16">20</v>
                             <v n="TypeNodeIdLong">2640826223L</v>
                             <v n="LibraryId">"visuelemmeter, 3.5.13.0 (system)"</v>
+                            <n n="ElementId" />
                             <v n="DisplayTextId">"TL_ElementProperties.Orientation"</v>
                             <v n="DescriptionTextID">"TL_ElementProperties.Desc_BarOrientation"</v>
                             <v n="DescriptionUseParent">false</v>
@@ -1187,6 +1236,10 @@
                             </a>
                             <v n="EnumValueLibraryId">"visuelemmeter, 3.5.13.0 (system)"</v>
                             <n n="DynamicEnumMemberVisibilityCheckerTypeGuid" />
+                            <a n="EnumValueDisplayName" et="String">
+                              <n />
+                              <n />
+                            </a>
                             <l n="TypeNodeChildren" t="ArrayList" />
                             <o n="TypeNodeType" t="TypeNodeType">
                               <v n="TypeClass" t="TypeClass">Userdef</v>
@@ -1215,6 +1268,7 @@
                             <v n="TypeNodeId" t="Int16">21</v>
                             <v n="TypeNodeIdLong">3675497837L</v>
                             <v n="LibraryId">"visuelemmeter, 3.5.13.0 (system)"</v>
+                            <n n="ElementId" />
                             <v n="DisplayTextId">"TL_ElementProperties.RunningDirection"</v>
                             <v n="DescriptionTextID">"TL_ElementProperties.Desc_RunningDirection"</v>
                             <v n="DescriptionUseParent">false</v>
@@ -1238,6 +1292,10 @@
                             </a>
                             <v n="EnumValueLibraryId">"visuelemmeter, 3.5.13.0 (system)"</v>
                             <n n="DynamicEnumMemberVisibilityCheckerTypeGuid" />
+                            <a n="EnumValueDisplayName" et="String">
+                              <n />
+                              <n />
+                            </a>
                             <l n="TypeNodeChildren" t="ArrayList" />
                             <o n="TypeNodeType" t="TypeNodeType">
                               <v n="TypeClass" t="TypeClass">Userdef</v>
@@ -1266,6 +1324,7 @@
                             <v n="TypeNodeId" t="Int16">22</v>
                             <v n="TypeNodeIdLong">3841252171L</v>
                             <v n="LibraryId">"visuelemmeter, 3.5.13.0 (system)"</v>
+                            <n n="ElementId" />
                             <v n="DisplayTextId">"TL_ElementProperties.RunningDirection"</v>
                             <v n="DescriptionTextID">"TL_ElementProperties.Desc_RunningDirection"</v>
                             <v n="DescriptionUseParent">false</v>
@@ -1280,6 +1339,7 @@
                             <n n="EnumValueVisibilityAttributeValues" />
                             <n n="EnumValueLibraryId" />
                             <n n="DynamicEnumMemberVisibilityCheckerTypeGuid" />
+                            <n n="EnumValueDisplayName" />
                             <l n="TypeNodeChildren" t="ArrayList" />
                             <o n="TypeNodeType" t="TypeNodeType">
                               <v n="TypeClass" t="TypeClass">Bool</v>
@@ -1308,6 +1368,7 @@
                             <v n="TypeNodeId" t="Int16">23</v>
                             <v n="TypeNodeIdLong">2429759797L</v>
                             <v n="LibraryId">"visuelemmeter, 3.5.13.0 (system)"</v>
+                            <n n="ElementId" />
                             <v n="DisplayTextId">"TL_ElementProperties.BarOptimumSize"</v>
                             <v n="DescriptionTextID">"TL_ElementProperties.Desc_BarOptimumSize"</v>
                             <v n="DescriptionUseParent">false</v>
@@ -1346,6 +1407,7 @@
                         <v n="TypeNodeId" t="Int16">18</v>
                         <v n="TypeNodeIdLong">2233288781L</v>
                         <v n="LibraryId">"visuelemmeter, 3.5.13.0 (system)"</v>
+                        <n n="ElementId" />
                         <v n="DisplayTextId">"TL_ElementProperties.Bar"</v>
                         <v n="DescriptionTextID">"TL_ElementProperties.Desc_GeneralConfiguration"</v>
                         <v n="DescriptionUseParent">false</v>
@@ -1376,6 +1438,7 @@
                           <v n="ExplicitColor">-16777216</v>
                           <v n="CanonicalName">"Font-Standard"</v>
                           <v n="FontName">"Arial"</v>
+                          <v n="DisplayName">""</v>
                           <v n="FontSize">12</v>
                           <v n="ScriptIdentification">0</v>
                           <v n="DoubleFontSize" t="Double">0</v>
@@ -1422,6 +1485,7 @@
                               <n n="EnumValueVisibilityAttributeValues" />
                               <n n="EnumValueLibraryId" />
                               <n n="DynamicEnumMemberVisibilityCheckerTypeGuid" />
+                              <n n="EnumValueDisplayName" />
                               <l n="TypeNodeChildren" t="ArrayList" />
                               <o n="TypeNodeType" t="TypeNodeType">
                                 <v n="TypeClass" t="TypeClass">Int</v>
@@ -1442,6 +1506,7 @@
                               <v n="TypeNodeId" t="Int16">63</v>
                               <v n="TypeNodeIdLong">27094815L</v>
                               <v n="LibraryId">"visuelemmeter, 3.5.13.0 (system)"</v>
+                              <n n="ElementId" />
                               <n n="DisplayTextId" />
                               <n n="DescriptionTextID" />
                               <v n="DescriptionUseParent">false</v>
@@ -1460,6 +1525,7 @@
                                   <n n="EnumValueVisibilityAttributeValues" />
                                   <n n="EnumValueLibraryId" />
                                   <n n="DynamicEnumMemberVisibilityCheckerTypeGuid" />
+                                  <n n="EnumValueDisplayName" />
                                   <l n="TypeNodeChildren" t="ArrayList" />
                                   <o n="TypeNodeType" t="TypeNodeType">
                                     <v n="TypeClass" t="TypeClass">Real</v>
@@ -1484,6 +1550,7 @@
                                   <v n="TypeNodeId" t="Int16">2</v>
                                   <v n="TypeNodeIdLong">2282471140L</v>
                                   <v n="LibraryId">"visuelemmeter, 3.5.13.0 (system)"</v>
+                                  <n n="ElementId" />
                                   <v n="DisplayTextId">"TL_ElementProperties.AreaBegin"</v>
                                   <v n="DescriptionTextID">"TL_ElementProperties.Desc_AreaBegin"</v>
                                   <v n="DescriptionUseParent">false</v>
@@ -1498,6 +1565,7 @@
                                   <n n="EnumValueVisibilityAttributeValues" />
                                   <n n="EnumValueLibraryId" />
                                   <n n="DynamicEnumMemberVisibilityCheckerTypeGuid" />
+                                  <n n="EnumValueDisplayName" />
                                   <l n="TypeNodeChildren" t="ArrayList" />
                                   <o n="TypeNodeType" t="TypeNodeType">
                                     <v n="TypeClass" t="TypeClass">Real</v>
@@ -1522,6 +1590,7 @@
                                   <v n="TypeNodeId" t="Int16">3</v>
                                   <v n="TypeNodeIdLong">1219577456L</v>
                                   <v n="LibraryId">"visuelemmeter, 3.5.13.0 (system)"</v>
+                                  <n n="ElementId" />
                                   <v n="DisplayTextId">"TL_ElementProperties.AreaEnd"</v>
                                   <v n="DescriptionTextID">"TL_ElementProperties.Desc_AreaEnd"</v>
                                   <v n="DescriptionUseParent">false</v>
@@ -1536,6 +1605,7 @@
                                   <n n="EnumValueVisibilityAttributeValues" />
                                   <n n="EnumValueLibraryId" />
                                   <n n="DynamicEnumMemberVisibilityCheckerTypeGuid" />
+                                  <n n="EnumValueDisplayName" />
                                   <l n="TypeNodeChildren" t="ArrayList" />
                                   <o n="TypeNodeType" t="TypeNodeType">
                                     <v n="TypeClass" t="TypeClass">DWord</v>
@@ -1562,6 +1632,7 @@
                                   <v n="TypeNodeId" t="Int16">4</v>
                                   <v n="TypeNodeIdLong">263908425L</v>
                                   <v n="LibraryId">"visuelemmeter, 3.5.13.0 (system)"</v>
+                                  <n n="ElementId" />
                                   <v n="DisplayTextId">"TL_ElementProperties.Color"</v>
                                   <v n="DescriptionTextID">"TL_ElementProperties.Desc_AreaColor"</v>
                                   <v n="DescriptionUseParent">false</v>
@@ -1592,6 +1663,7 @@
                               <v n="TypeNodeId" t="Int16">1</v>
                               <v n="TypeNodeIdLong">3361654365L</v>
                               <v n="LibraryId">"visuelemmeter, 3.5.13.0 (system)"</v>
+                              <n n="ElementId" />
                               <n n="DisplayTextId" />
                               <n n="DescriptionTextID" />
                               <v n="DescriptionUseParent">false</v>
@@ -1620,6 +1692,7 @@
                             <v n="TypeNodeId" t="Int16">62</v>
                             <v n="TypeNodeIdLong">2264771898L</v>
                             <v n="LibraryId">"visuelemmeter, 3.5.13.0 (system)"</v>
+                            <n n="ElementId" />
                             <v n="DisplayTextId">"TL_ElementProperties.Areas"</v>
                             <n n="DescriptionTextID" />
                             <v n="DescriptionUseParent">true</v>
@@ -1634,6 +1707,7 @@
                             <n n="EnumValueVisibilityAttributeValues" />
                             <n n="EnumValueLibraryId" />
                             <n n="DynamicEnumMemberVisibilityCheckerTypeGuid" />
+                            <n n="EnumValueDisplayName" />
                             <l n="TypeNodeChildren" t="ArrayList" />
                             <o n="TypeNodeType" t="TypeNodeType">
                               <v n="TypeClass" t="TypeClass">Int</v>
@@ -1654,6 +1728,7 @@
                             <v n="TypeNodeId" t="Int16">63</v>
                             <v n="TypeNodeIdLong">27094815L</v>
                             <v n="LibraryId">"visuelemmeter, 3.5.13.0 (system)"</v>
+                            <n n="ElementId" />
                             <n n="DisplayTextId" />
                             <n n="DescriptionTextID" />
                             <v n="DescriptionUseParent">false</v>
@@ -1690,6 +1765,7 @@
                         <v n="TypeNodeId" t="Int16">61</v>
                         <v n="TypeNodeIdLong">3368668114L</v>
                         <v n="LibraryId">"visuelemmeter, 3.5.13.0 (system)"</v>
+                        <n n="ElementId" />
                         <v n="DisplayTextId">"TL_ElementProperties.ColorAreas"</v>
                         <v n="DescriptionTextID">"TL_ElementProperties.Desc_ColorAreas"</v>
                         <v n="DescriptionUseParent">false</v>
@@ -1723,6 +1799,14 @@
                       <v n="Id">2597686782L</v>
                       <v n="Value">false</v>
                     </o>
+                    <o>
+                      <v n="Id">550940142L</v>
+                      <v n="Value">0</v>
+                    </o>
+                    <o>
+                      <v n="Id">1473355128L</v>
+                      <v n="Value">0</v>
+                    </o>
                   </l>
                 </o>
                 <v n="VisualElementName">"BarDisplayImage"</v>
@@ -1738,6 +1822,10 @@
                 <d n="SubElements" t="Hashtable" />
                 <v n="VisualElementId">15</v>
                 <l n="UserManagementAccessRights" t="ArrayList" />
+                <v n="AnimationDuration">"0"</v>
+                <v n="BringToForeground">""</v>
+                <v n="ElementVersion" t="Byte">0</v>
+                <n n="TabOrder" />
               </o>
               <o>
                 <a n="ConfiguredComplexInputs" et="ComplexInput" />
@@ -1818,6 +1906,7 @@
                           <v n="ExplicitColor">-16777216</v>
                           <v n="CanonicalName">"Font-Standard"</v>
                           <v n="FontName">"Arial"</v>
+                          <v n="DisplayName">""</v>
                           <v n="FontSize">12</v>
                           <v n="ScriptIdentification">0</v>
                           <v n="DoubleFontSize" t="Double">0</v>
@@ -1867,6 +1956,10 @@
                 <d n="SubElements" t="Hashtable" />
                 <v n="VisualElementId">18</v>
                 <l n="UserManagementAccessRights" t="ArrayList" />
+                <v n="AnimationDuration">"0"</v>
+                <v n="BringToForeground">""</v>
+                <v n="ElementVersion" t="Byte">0</v>
+                <n n="TabOrder" />
               </o>
               <o>
                 <a n="ConfiguredComplexInputs" et="ComplexInput" />
@@ -1979,6 +2072,7 @@
                           <v n="ExplicitColor">-16777216</v>
                           <v n="CanonicalName">"Font-Standard"</v>
                           <v n="FontName">"Arial"</v>
+                          <v n="DisplayName">""</v>
                           <v n="FontSize">12</v>
                           <v n="ScriptIdentification">0</v>
                           <v n="DoubleFontSize" t="Double">0</v>
@@ -2028,6 +2122,10 @@
                 <d n="SubElements" t="Hashtable" />
                 <v n="VisualElementId">19</v>
                 <l n="UserManagementAccessRights" t="ArrayList" />
+                <v n="AnimationDuration">"0"</v>
+                <v n="BringToForeground">""</v>
+                <v n="ElementVersion" t="Byte">0</v>
+                <n n="TabOrder" />
               </o>
             </l>
             <v n="BackgroundBitmapId">""</v>
@@ -2041,10 +2139,13 @@
               <v n="BgUseColor">16777215</v>
               <v n="BgUseGradient">false</v>
             </o>
+            <v n="AllElementsHaveDynamicVisibility">false</v>
           </o>
           <o n="GeneratedLMMDescriptions" t="GeneratedLanguageModelEntriesData">
             <o n="GeneratedVisuFbDescription" t="GenericFbDescription">
               <d n="FbMethods" t="CaseInsensitiveHashtable_1" ckt="String" cvt="Guid">
+                <v>AreAllElementsHidden</v>
+                <v>8c440cee-f585-5b5a-a925-1d54e1f3c207</v>
                 <v>ContainsPoint</v>
                 <v>9460ea77-f49b-490e-9d8d-b948c134b717</v>
                 <v>Destruct</v>
@@ -2055,6 +2156,8 @@
                 <v>f8612052-746a-45e3-bb1d-598f4483400e</v>
                 <v>FB_Reinit</v>
                 <v>59c21156-c54b-4bf8-8eca-2f0f1f78fdbe</v>
+                <v>GetCallerNamespace</v>
+                <v>ef2ed8fb-e34d-5323-a466-ab3ddb224697</v>
                 <v>GetClientData</v>
                 <v>e07e72d5-51b5-48ed-9b17-c4b9d8d0675f</v>
                 <v>GetDialogInterface</v>
@@ -2065,6 +2168,8 @@
                 <v>88bab843-57a0-4691-bad9-e2fc055f1878</v>
                 <v>GetElementIdArray</v>
                 <v>0fd8a4e8-7f82-427b-abd6-9c9625ba546d</v>
+                <v>GetElementName</v>
+                <v>230404c8-0836-5134-ada4-c0cc3f21ea71</v>
                 <v>GetInitializeVersion</v>
                 <v>649859db-48dd-420d-a0e1-5c8688aee50b</v>
                 <v>GetInstance</v>
@@ -2081,6 +2186,8 @@
                 <v>7582f329-92ee-415e-920d-614cec6ed815</v>
                 <v>GetSurroundingRect</v>
                 <v>0e7c2b86-1a9f-4142-b911-5253acdb30e0</v>
+                <v>GetTabOrderIdArray</v>
+                <v>c2e107f6-95f1-5822-ab2e-33698bdb4117</v>
                 <v>GetText</v>
                 <v>a65fdd9c-3167-4cd6-b89f-76502b06fee3</v>
                 <v>GetTextProperties</v>
@@ -2109,6 +2216,8 @@
                 <v>a44c1cce-6dbe-4626-95cc-49f9275e6abc</v>
                 <v>SetClientData</v>
                 <v>107e2cf4-604f-4871-845b-4659e2689b54</v>
+                <v>SetContainerSize</v>
+                <v>66be2c7a-1fa2-5569-a16b-2c62d67f8857</v>
                 <v>SetDialogInterface</v>
                 <v>4dc84129-5757-4cc6-b43f-917043def51e</v>
                 <v>SetResult</v>
@@ -2119,6 +2228,12 @@
                 <v>fcd40c46-1942-487b-b3bf-15f020e10410</v>
                 <v>Update</v>
                 <v>a7acf6ae-b4a5-484e-ac24-08de00eda7de</v>
+              </d>
+              <d n="FbProperties" t="CaseInsensitiveHashtable_1" ckt="String" cvt="Guid">
+                <v>__getContainer</v>
+                <v>79ad72fe-163d-5fc0-858a-5850768d45a4</v>
+                <v>__getVisu</v>
+                <v>11b36b11-9937-567a-808d-febc45261028</v>
               </d>
               <v n="FbName">"NotImportant"</v>
               <v n="FbGuid">{5d31f866-00db-427a-9f6e-abf76c84b88d}</v>
@@ -2136,6 +2251,7 @@
                 <v>FB_Reinit</v>
                 <v>40e5d865-b430-400d-b221-5ba28d4f1a48</v>
               </d>
+              <d n="FbProperties" t="CaseInsensitiveHashtable_1" />
               <v n="FbName">"NotImportant"</v>
               <v n="FbGuid">{de7cc0ca-1f01-4eca-a7f0-3d8174eb9d4f}</v>
             </o>
@@ -2168,11 +2284,14 @@
                 <v>3670c693-a0ab-43dc-b101-82b3a861f725</v>
                 <v>ExecuteMouseUp</v>
                 <v>7429f202-537f-47b3-a924-180b24b67bc5</v>
+                <v>ExecuteValueChanged</v>
+                <v>ca8c71e8-2263-4a00-8d74-3a4d22988e9f</v>
                 <v>GetElementInfo</v>
                 <v>5e6f0fbe-541f-43d9-809d-413bd44798c5</v>
                 <v>Initialize</v>
                 <v>04e510dd-3232-4171-9ab6-8ac1710be48f</v>
               </d>
+              <d n="FbProperties" t="CaseInsensitiveHashtable_1" />
               <v n="FbName">"NotImportant"</v>
               <v n="FbGuid">{429e9ba2-4b91-484f-9f6f-c89ec2406320}</v>
             </o>
@@ -2180,23 +2299,10 @@
           </o>
           <v n="LastUsedIdForIdentifier">20</v>
           <o n="TextDocument" t="TextDocument">
-            <a n="TextLines" cet="TextLine">
-              <o>
-                <v n="Id">2L</v>
-                <n n="Tag" />
-                <v n="Text">"VAR_IN_OUT"</v>
-              </o>
-              <o>
-                <v n="Id">3L</v>
-                <n n="Tag" />
-                <v n="Text">"	"</v>
-              </o>
-              <o>
-                <v n="Id">1L</v>
-                <n n="Tag" />
-                <v n="Text">"END_VAR"</v>
-              </o>
-            </a>
+            <v n="TextBlobForSerialisation">"VAR_IN_OUT
+	
+END_VAR"</v>
+            <n n="LineInfoPersistence" />
           </o>
           <v n="GvlCreated">false</v>
           <n n="LMEntry" />
@@ -2223,9 +2329,15 @@
                 <v n="Width">800</v>
                 <v n="Height">600</v>
               </o>
+              <v>2</v>
+              <o>
+                <v n="Width">800</v>
+                <v n="Height">600</v>
+              </o>
             </d2>
-            <v n="Version">1</v>
+            <v n="Version">2</v>
           </o>
+          <n n="FrameInterfaceDataModel" />
         </o>
       </Data>
       <TypeList>
@@ -2233,6 +2345,7 @@
         <Type n="BackgroundSettings">{1038f12c-dd4b-4f96-87a3-a350fe8f3552}</Type>
         <Type n="BasicTypeNode">{f7e1e748-ea0f-4fcb-b563-94837ee17e8d}</Type>
         <Type n="Boolean">System.Boolean</Type>
+        <Type n="Byte">System.Byte</Type>
         <Type n="CaseInsensitiveHashtable">{02a85e84-ef2d-46fc-93f2-acb0bbff3eda}</Type>
         <Type n="CaseInsensitiveHashtable_1">{7df88604-7ac5-4e36-91c4-55e4fdad3e68}</Type>
         <Type n="ComplexInput">{1de566f6-72a7-494c-9353-9a418172c96e}</Type>
@@ -2244,7 +2357,6 @@
         <Type n="Guid">System.Guid</Type>
         <Type n="Hashtable">System.Collections.Hashtable</Type>
         <Type n="HotkeyConfiguration">{6b108d46-58af-4e41-a3f4-174d8f160cc4}</Type>
-        <Type n="IInputAction[]">_3S.CoDeSys.VisualElem.IInputAction[], VisualElem, Version=3.5.13.0, Culture=neutral, PublicKeyToken=null</Type>
         <Type n="Int16">System.Int16</Type>
         <Type n="Int32">System.Int32</Type>
         <Type n="Int64">System.Int64</Type>
@@ -2254,8 +2366,8 @@
         <Type n="String">System.String</Type>
         <Type n="StructuredTypeNode">{503c5b2e-e80e-4ee7-ae00-c5b93a62b1aa}</Type>
         <Type n="STSnippetInputAction">{6302d3fe-6ea5-4c42-819a-a9734a133b3d}</Type>
+        <Type n="STSnippetInputAction[]">_3S.CoDeSys.VisualElem.STSnippetInputAction[], VisualElem.plugin, Version=4.8.0.0, Culture=neutral, PublicKeyToken=null</Type>
         <Type n="TextDocument">{f3878285-8e4f-490b-bb1b-9acbb7eb04db}</Type>
-        <Type n="TextLine">{a5de0b0b-1cb5-4913-ac21-9d70293ec00d}</Type>
         <Type n="TypeClass">{16f7aa24-038f-444e-9d81-b001bc091d35}</Type>
         <Type n="TypeNodeAttributes2">{c1464dbe-c10d-4717-be8f-63efe8638434}</Type>
         <Type n="TypeNodeType">{b12a9636-e818-4598-ae0d-fb6a2446102c}</Type>
@@ -2284,6 +2396,10 @@
             <v n="Internal">false</v>
             <v n="DialogIsOpaque">false</v>
             <v n="DialogIsOpaqueIsSet">false</v>
+            <v n="UseParentSizeProperties">false</v>
+            <n n="ToolboxCategory" />
+            <n n="ToolboxImageId" />
+            <v n="IsCustomCategory">false</v>
           </o>
         </Data>
         <TypeList>

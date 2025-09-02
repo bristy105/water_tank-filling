@@ -19,7 +19,7 @@
 		</System>
 		<Plc>
 			<Project GUID="{DBDA1A88-4BEB-4ACD-ABAC-BD0C05B2A462}" Name="Assignment" PrjFilePath="Assignment\Assignment.plcproj" TmcFilePath="Assignment\Assignment.tmc" ReloadTmc="true" AmsPort="851" FileArchiveSettings="#x000e" SymbolicMapping="true">
-				<Instance Id="#x08502000" TcSmClass="TComPlcObjDef" KeepUnrestoredLinks="2" TmcHash="{90032E88-B990-9F74-BC03-54F8EAED8CBC}" TmcPath="Assignment\Assignment.tmc">
+				<Instance Id="#x08502000" TcSmClass="TComPlcObjDef" KeepUnrestoredLinks="2" TmcHash="{E5EA64BB-C014-A5BF-76DD-6406B400DECE}" TmcPath="Assignment\Assignment.tmc">
 					<Name>Assignment Instance</Name>
 					<CLSID ClassFactory="TcPlc30">{08500001-0000-0000-F000-000000000064}</CLSID>
 					<Contexts>
